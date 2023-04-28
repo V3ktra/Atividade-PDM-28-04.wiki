@@ -20,12 +20,12 @@ Essa área presenta títulos originais do aplicativo que podem ser filtrados por
 ![image](https://user-images.githubusercontent.com/101645963/235248340-6db61445-0f35-4064-a2c8-ee1d65c50eeb.png)
 
 Canvas<br>
-Possuindo duas abas, uma que mostra os títulos em destaque e outra que os mais famosos de cada gênero<br>
+Possuindo duas abas, uma que mostra as séries em destaque, recomendando as melhores cinco de caga gênero, e também tendo uma aba separada para escolher histórias por gêneros. <br>
 ![image](https://user-images.githubusercontent.com/101645963/235248478-dfc6faa5-bee9-47d6-902f-1283343d749a.png)
 
-A aba My apresentará as histórias salvas pelo usuário.<br>
+A aba My apresentará as histórias salvas pelo usuário, sendo separadas em recente, inscritas, downloads, desbloqueadas, criadores e comentários. .<br>
 ![image](https://user-images.githubusercontent.com/101645963/235248767-0319ad66-dbad-4989-a4b9-52459fa1e072.png)
 
-E a aba More apresenta configurações e o log in.<br>
+E a aba More apresenta seu saldo, um botão para pesquisas, configurações e tradução feita por fans.<br>
 ![image](https://user-images.githubusercontent.com/101645963/235248792-493d9bfd-0df4-4bd7-b782-4f7f48044078.png)
 

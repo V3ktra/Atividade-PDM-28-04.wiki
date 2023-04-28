@@ -1,4 +1,4 @@
-######"Home"(casa)<br>
+# "Home"(casa)<br>
 
 - Parte superior: mostra os principais quadrinhos do aplicativo, com as "tags" de gênero, uma pequena sinopse e a quantidade de leitores.<br>
 ![image](https://user-images.githubusercontent.com/101645963/235249019-8d3d3551-44a3-4635-8218-a2e92fc28383.png)

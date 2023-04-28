@@ -1,7 +1,7 @@
 # "Updates"(atualizações)<br>
-No MANGÁ PLUS, a aba inicial é Updates, que mostra 
-**- Parte de cima:** mangás em destaque, 
-**- Parte do meio:** o conteúdo majoritário da aba são os títulos atualizados recentemente, os mais recentes aparecem primeiro, os que já foram atualizados a mais tempo estão mais para baixo na aba, com um limite de 7 dias passados. 
+No MANGÁ PLUS, a aba inicial é Updates, que mostra: <br>
+**- Parte de cima:** mangás em destaque, <br>
+**- Parte do meio:** o conteúdo majoritário da aba são os títulos atualizados recentemente, os mais recentes aparecem primeiro, os que já foram atualizados a mais tempo estão mais para baixo na aba, com um limite de 7 dias passados. <br>
 **- Parte de baixo:** A barra de navegação é fixa na parte inferior da tela.<br>
 ![image](https://user-images.githubusercontent.com/101645963/235252494-527812f6-63d2-421c-8b88-df8440eccc0f.png)
 ## "Featured"(característica)<br>

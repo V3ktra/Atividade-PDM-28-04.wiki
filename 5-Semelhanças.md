@@ -13,8 +13,10 @@ Conforme o usuário rola tela a baixo, aparecem mais quadrinhos separados por di
 Elementos importantes nos três apps: <br>
 Barra de navegação fixa nas pontas superiores ou inferiores da tela ao lado direito<br>
 ![image](https://user-images.githubusercontent.com/101645963/235260567-bcf4a27f-1885-4d59-b64f-bd43d115d68f.png) 
-![image](https://user-images.githubusercontent.com/101645963/235260592-c4a93b08-d732-4e28-9737-ea3640c0e23a.png)
-![image](https://user-images.githubusercontent.com/101645963/235260691-c1fcbb08-be36-4658-bc1e-8e1135f25d9b.png)
+![image](https://user-images.githubusercontent.com/101645963/235260592-c4a93b08-d732-4e28-9737-ea3640c0e23a.png) 
+![image](https://user-images.githubusercontent.com/101645963/235260720-5c909eda-811e-4582-a168-9acf8007b19a.png)
+
+
 
 
 Listas horizontais com diversas histórias separadas por tópicos.<br>

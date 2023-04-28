@@ -1,5 +1,5 @@
 # For you(Para você)<br>
-Utilizando a mesma base da tela Home do Tapas<br>
+Utilizando a mesma base da tela Home do Tapas<br><br>
 **Parte superior:** mostra os quadrinhos mais vistos do aplicativo, com uma capa chamativa, título e uma pequena frase. Bem ao topo , na esquerda há a logo do aplicativo e há direita um botão de busca.<br>
 ![image](https://user-images.githubusercontent.com/101645963/235246037-367197ee-98ac-497e-8315-4b1d9765d873.png)
 

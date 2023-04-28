@@ -1,1 +1,2 @@
-manga plus
+Updates<br>
+No MANGÁ PLUS, a aba inicial é Updates, que mostra , no topo, mangás em destaque, e o conteúdo majoritário da aba são os títulos atualizados recentemente, os mais recentes aparecem primeiro , os que já foram atualizados a mais tempo estão mais para baixo na aba, com um limite de 7 dias passados. A barra de navegação é fixa na parte inferior da tela.<br>

@@ -1,6 +1,6 @@
 # "Home"(casa)<br>
 
-** - Parte superior: ** mostra os principais quadrinhos do aplicativo, com as "tags" de gênero, uma pequena sinopse e a quantidade de leitores.<br>
+**- Parte superior:** mostra os principais quadrinhos do aplicativo, com as "tags" de gênero, uma pequena sinopse e a quantidade de leitores.<br>
 ![image](https://user-images.githubusercontent.com/101645963/235249019-8d3d3551-44a3-4635-8218-a2e92fc28383.png)
 ** - Parte do meio: ** lista de quadrinhos separados por diferentes tópicos como recém-lançados/atualizados, histórico do usuário para continuar a leitura, etc.<br>
 ![image](https://user-images.githubusercontent.com/101645963/235249056-f929f6a1-a97a-42ce-87f9-624df2ecc942.png)

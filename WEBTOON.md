@@ -26,6 +26,6 @@ Possuindo duas abas, uma que mostra os títulos em destaque e outra que os mais 
 A aba My apresentará as histórias salvas pelo usuário.<br>
 ![image](https://user-images.githubusercontent.com/101645963/235248767-0319ad66-dbad-4989-a4b9-52459fa1e072.png)
 
-E a aba More apresenta configurações e o log in.
+E a aba More apresenta configurações e o log in.<br>
 ![image](https://user-images.githubusercontent.com/101645963/235248792-493d9bfd-0df4-4bd7-b782-4f7f48044078.png)
 

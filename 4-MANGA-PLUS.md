@@ -1,7 +1,6 @@
 # "Updates"(atualizações)<br>
 No MANGÁ PLUS, a aba inicial é Updates, que mostra primeiramente no topo, mangás em destaque, e o conteúdo majoritário da aba são os títulos atualizados recentemente, os mais recentes aparecem primeiro, os que já foram atualizados a mais tempo estão mais para baixo na aba, com um limite de 7 dias passados. A barra de navegação é fixa na parte inferior da tela.<br>
 ![image](https://user-images.githubusercontent.com/101645963/235252494-527812f6-63d2-421c-8b88-df8440eccc0f.png)
-Featured<br>
 ## "Featured"(característica)<br>
 A aba Featured apresenta conteúdos exclusivos, como entrevistas com escritores, propagandas para determinados mangás e notícias do app. É possível identificar que os elementos nessa tela são como ImageButtons no Android Studio, sendo botões com imagens.<br>
 ![image](https://user-images.githubusercontent.com/101645963/235252612-4e9ad054-6548-4b4e-964f-fd38ce33df15.png)

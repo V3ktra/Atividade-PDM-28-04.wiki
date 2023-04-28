@@ -1,4 +1,4 @@
-Como da para perceber, há grande semelhança na distribuição de elementos na tela inicial.<br>
+Como é possível notar, há grande semelhança na distribuição de elementos na tela inicial.<br>
 No topo da tela, é onde disponibiliza as histórias principais e os títulos que acabaram de ser adicionados ao aplicativo ou que foram atualizados. <br>
 Conforme o usuário rola tela a baixo, aparecem mais quadrinhos separados por diversas categorias, sendo histórias já vistas, recomendações ou por tópicos diferenciados.<br>
 Elementos importantes nos três apps: <br>

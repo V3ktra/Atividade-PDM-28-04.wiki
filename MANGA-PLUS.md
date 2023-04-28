@@ -1,1 +1,0 @@
-mangá só que plus
